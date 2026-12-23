@@ -15,6 +15,7 @@
 |---|---|
 | HingeDot-Design-Review.pdf | 外形、開閉時の厚さ、キー・ヒンジの位置、断面構成、電気接続の概要。完全な回路図や製図規格に従った製造図面ではありません。 |
 | HingeDot-BOM.md / HingeDot-BOM.csv | 部品表。数量は1台分で予備を含みません。型番未確定・現物確認が必要な箇所を記載。 |
+| HingeDot-Cost.md | 部品の購入先リンクと、1台分の費用の試算（2026-12-24調べ）。 |
 | HingeDot-Clear-Open-Review.glb / HingeDot-Clear-Closed-Review.glb | 開状態と閉状態を別々に確認できるクリア外装モデル。 |
 | HingeDot-3D-Viewer.html | オフラインの3Dビューア。ダウンロードしてWebGL対応ブラウザで開くと、0〜180°のスライダー、ドラッグでの回転、拡大縮小を使えます。GitHubの画面上やファイルアプリのプレビューでは操作できない場合があります。 |
 | HingeDot-Hinged-Review.glb | 折りたたみアニメーション入りのGLB。アニメーション対応のGLBビューアやBlenderで、再生や時間位置を変えて確認できます。 |
